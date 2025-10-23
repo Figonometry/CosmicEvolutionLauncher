@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="SpaceTime Launcher:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/SpaceTime_Launcher_jar</output-path>
+    <root id="archive" name="SpaceTime Launcher.jar">
+      <element id="module-output" name="SpaceTime Launcher" />
+    </root>
+  </artifact>
+</component>
